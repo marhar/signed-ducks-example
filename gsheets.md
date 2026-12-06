@@ -17,15 +17,17 @@ INSTALL AND LOAD gsheets FROM signed_ducks;
 
 Get access to your Google Sheets. Google only allows one-hour access with simple user
 tokens. A web page with the access token will pop up: copy and paste it into the terminal
-window when prompted. Then select from a well-known test sheet:
+window when prompted. Then select from our test sheet:
 
-https://docs.google.com/spreadsheets/d/1aSA_3z1Twkq51R4_2E1CWF1eiSdIvpJJpebTFrP_kh4
+https://docs.google.com/spreadsheets/d/15uKB2H6KhTrL97b78Z5qaBtJaNaMhFVB0nRa1hKMvY0
 
 ```sql
 CREATE SECRET (TYPE gsheet);
 
-SELECT * FROM read_gsheet('1aSA_3z1Twkq51R4_2E1CWF1eiSdIvpJJpebTFrP_kh4', header=true);
+SELECT * FROM read_gsheet('15uKB2H6KhTrL97b78Z5qaBtJaNaMhFVB0nRa1hKMvY0', header=true);
 ```
+
+All of these steps in one file: [test-load-extended.sql](test-load-extended.sql).
 
 Lots of examples:
 - https://duckdb-gsheets.com
