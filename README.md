@@ -3,7 +3,9 @@
 DuckDB signed extension repositories -- example and HOWTO. Extensions here are signed with our own key and served as a DuckDB 2.0 custom extension repository.
 
 - Repository prefix: `https://marhar.github.io/signed-ducks-example/extensions`
-- Signing key fingerprints (SHA-256): _TBD_
+- Signing key fingerprints (SHA-256):
+  - `sha256:bc902131ade1a1abb00c405d5f47b1f1cd0a1336133135ecd9fb89aeb92cf937` (current)
+  - `sha256:a3b14491611542d134e71e169137ff8c9d6512566be573460c51d84d2c25fa6e` (spare)
 
 ## Using it
 

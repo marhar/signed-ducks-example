@@ -1,0 +1,8 @@
+{
+    "version": 1,
+    "repository_url": "https://marhar.github.io/signed-ducks-example/extensions",
+    "signature_keys": [
+        "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjYmXbWYR4zCW5ElbC4qv\nPPDt0+JFdhRIOVx9vnPykGGBXlqQBT+2SUuH9CrWm1Oz4b/vnzvdT9lc8zuLDdFn\n+MO7Lu94zvForiqr1AayF1SXEgxtjAnW4yF0ijRNhUphbXh0s1kcOSvOWUOS6seJ\nu8YeyAgDuD4Ea4SMYf+DfZaWadeYlTYp5/2JC+x5y6VI7GhNbauotvNN2ceFCieu\nOquosaDWQ43eLB3RZhS1TlutSaGr35PwfyuMptxcNPY3pzAMwI7UGvhxa0AgGzRO\nwewYaMvmcpB8Xna1fIjzAET+EI/evovBzIHpR7YXskpS7gG0ChmNYLKl7twfhSvO\n+wIDAQAB\n-----END PUBLIC KEY-----\n",
+        "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA10VEaxgxgDrZPfyxAqoA\nGqTFKoaKjobwA0ywPO3Ve10MrClOHfLVn/75+3xAEqcZdFR0d67Y2hStFomy5CRP\nRFEAwhabB+e3Gq/pH6pcGFFt8IuOeYm9b84NXF3M2915r+KDEs5VybjcRuUXTh2b\niX7BJCSHwUQih+jleTemkVy/SQ2s8czB9EKt56rICAblKa4BGPOPu9SidTBjKiEM\nEVPNx+nknnwu2fLgLVCcAB+pxx+eB09qQjKp7jxv4CU7VyLRMiST7e6DV4Fk46yX\nu5wxJhp/oDhSxdKaUq+igpwEL6qzlDU1V0q4cFMpv/mlxldhK5S0jRd/SafS6Cez\n2QIDAQAB\n-----END PUBLIC KEY-----\n"
+    ]
+}
