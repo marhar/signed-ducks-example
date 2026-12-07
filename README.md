@@ -1,29 +1,36 @@
 # signed-ducks-example
 
-DuckDB signed extension repositories -- example and HOWTO. Extensions here are signed with our own key and served as a DuckDB 2.0 custom extension repository.
+This repo shows how to create signed DuckDB extensions and publish them
+in a DuckDB extension repository.  This allows DuckDB users to install
+and access your extensions from your site, rather than submitting your
+extension to the (e.g.) Community Repository.
 
-- Repository prefix: `https://marhar.github.io/signed-ducks-example/extensions`
-- Signing key fingerprints (SHA-256):
-  - `sha256:bc902131ade1a1abb00c405d5f47b1f1cd0a1336133135ecd9fb89aeb92cf937` (current)
-  - `sha256:a3b14491611542d134e71e169137ff8c9d6512566be573460c51d84d2c25fa6e` (spare)
+I'm using Github Pages to publish this demo repository so that (a) you
+can see and reproduce exactly what I'm doing, and (b) I don't have to
+run a web server to keep this example alive.
 
-## Using it
+You will probably want to host your repository yourself;
+all the instructions here apply.  Details on signing and publishing
+are in [PUBLISHING.md](PUBLISHING.md).
 
-Once per machine (DuckDB 2.0.1+):
+## Example Usage (gsheets)
+
+I used [gsheets](gsheets.md) as an example in the publishing
+document, and published versions for linux and mac arm64, and
+linux amd64. Here's how to use them from this Signed Ducks repo.
 
 ```sql
+-- Installation: Create the signed_ducks repo and install. Do this once.
+
 SET allow_extension_repositories = 'allowed';
 CREATE EXTENSION REPOSITORY signed_ducks
     WITH PREFIX 'https://marhar.github.io/signed-ducks-example/extensions';
--- compare the returned key_fingerprints against the ones above
+
+-- Loading: Do this in each SQL session you use gsheets.
+
 INSTALL AND LOAD gsheets FROM signed_ducks;
+
+-- Upgrading: whenever a new version of gsheets is published.
+
+FORCE INSTALL gsheets FROM signed_ducks;
 ```
-
-Later sessions: `LOAD gsheets FROM signed_ducks;`
-Upgrade: `FORCE INSTALL gsheets FROM signed_ducks;`
-
-## Extensions
-
-- [gsheets](gsheets.md)
-
-Maintainers: see [PUBLISHING.md](PUBLISHING.md).
