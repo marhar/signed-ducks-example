@@ -27,8 +27,12 @@ CREATE EXTENSION REPOSITORY signed_ducks
     WITH PREFIX 'https://marhar.github.io/signed-ducks-example/extensions';
 
 -- Loading: Do this in each SQL session you use gsheets.
+-- The gsheet specified is a table of DuckDB releases.
 
 INSTALL AND LOAD gsheets FROM signed_ducks;
+CREATE TEMPORARY SECRET (TYPE gsheet);
+FROM read_gsheet('1K6s8yQUqopU3WU3YgtFRDtKHwMUfJgJiQ6w7cD9cbI4');
+
 
 -- Upgrading: whenever a new version of gsheets is published.
 
